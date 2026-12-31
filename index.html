@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>剖宫产日期择日参考 · 2026年12月21日—24日</title>
+<style>
+  :root {
+    --bg: #f2f5f9;
+    --card: #ffffff;
+    --ink: #1d2b3a;
+    --ink-2: #47586a;
+    --ink-3: #7b8a99;
+    --line: #e0e8f0;
+    --brand: #16324a;
+    --brand-2: #1f4a6d;
+    --blue: #1f6fb2;
+    --blue-soft: #eaf2fa;
+    --gold: #a9772a;
+    --gold-soft: #fdf6e7;
+    --gold-line: #ecd9ad;
+    --warn: #8c5a12;
+    --warn-bg: #fdf3e2;
+    --warn-line: #f0d6a6;
+    --shadow: 0 2px 10px rgba(22, 50, 74, 0.06);
+    --radius: 12px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+    background:
+      radial-gradient(1200px 460px at 50% -180px, rgba(31, 111, 178, 0.07), transparent 70%),
+      linear-gradient(180deg, #eef3f8 0%, #f3f6fa 40%, #f2f5f9 100%);
+    background-attachment: fixed;
+    color: var(--ink);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection { background: rgba(217, 168, 78, 0.35); }
+
+  .wrap {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 22px 56px;
+  }
+
+  /* ---------- 头部 ---------- */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(860px 380px at 88% -12%, rgba(224, 178, 92, 0.22), transparent 62%),
+      radial-gradient(720px 340px at 6% 118%, rgba(96, 158, 210, 0.18), transparent 60%),
+      linear-gradient(140deg, #0f2a42 0%, #1a3f5e 56%, #24557e 100%);
+    color: #fff;
+    padding: 50px 22px 44px;
+  }
+
+  .hero::after {
+    content: "";
+    position: absolute;
+    right: -70px;
+    bottom: -110px;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 1px solid rgba(232, 198, 132, 0.22);
+    box-shadow: 0 0 0 26px rgba(232, 198, 132, 0.05), 0 0 0 54px rgba(232, 198, 132, 0.03);
+    pointer-events: none;
+  }
+
+  .hero-inner { max-width: 1080px; margin: 0 auto; }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 12.5px;
+    letter-spacing: 2px;
+    color: #a9c6e0;
+    border: 1px solid rgba(169, 198, 224, 0.35);
+    border-radius: 999px;
+    padding: 3px 12px;
+    margin-bottom: 16px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    line-height: 1.4;
+    text-shadow: 0 2px 12px rgba(8, 24, 38, 0.35);
+  }
+
+  .hero h1::after {
+    content: "";
+    display: block;
+    width: 58px;
+    height: 3px;
+    margin-top: 14px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #e0b25c, rgba(224, 178, 92, 0));
+  }
+
+  .hero .sub {
+    margin-top: 12px;
+    font-size: 14.5px;
+    color: #c9dcec;
+    max-width: 780px;
+  }
+
+  .hero-meta {
+    margin-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .hero-meta span {
+    font-size: 12.5px;
+    color: #cfe2f1;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    padding: 4px 10px;
+  }
+
+  /* ---------- 通用区块 ---------- */
+  section { margin-top: 34px; animation: fadeUp 0.65s ease both; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: none; }
+  }
+
+  .sec-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .sec-head .bar {
+    width: 4px;
+    height: 20px;
+    border-radius: 2px;
+    background: linear-gradient(180deg, #d9a84e, var(--brand-2));
+  }
+
+  .sec-head h2 {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--brand);
+    letter-spacing: 0.3px;
+  }
+
+  .sec-head .idx {
+    font-size: 12.5px;
+    color: var(--ink-3);
+    margin-left: auto;
+  }
+
+  /* ---------- 总览卡片 ---------- */
+  .day-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .day-card {
+    position: relative;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 20px 20px 18px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+
+  .day-card:hover {
+    transform: translateY(-4px);
+    border-color: #cfdcea;
+    box-shadow: 0 12px 28px rgba(22, 50, 74, 0.13);
+  }
+
+  .day-card.pick {
+    border: 1.5px solid var(--gold-line);
+    box-shadow: 0 4px 18px rgba(169, 119, 42, 0.12);
+  }
+
+  .day-card.pick:hover {
+    border-color: #e0c078;
+    box-shadow: 0 14px 32px rgba(169, 119, 42, 0.22);
+  }
+
+  .pick-tag {
+    position: absolute;
+    top: -11px;
+    right: 16px;
+    background: linear-gradient(135deg, #b9812f, #d9a84e);
+    box-shadow: 0 3px 10px rgba(169, 119, 42, 0.3);
+    color: #fff;
+    font-size: 12px;
+    letter-spacing: 1px;
+    padding: 2px 12px;
+    border-radius: 999px;
+  }
+
+  .day-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px dashed var(--line);
+  }
+
+  .day-date {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--brand);
+    line-height: 1.2;
+  }
+
+  .day-date small {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink-2);
+    margin-left: 8px;
+  }
+
+  .day-lunar {
+    margin-top: 6px;
+    font-size: 13px;
+    color: var(--ink-3);
+  }
+
+  .gz {
+    text-align: right;
+    font-size: 12.5px;
+    color: var(--ink-2);
+    line-height: 1.9;
+    white-space: nowrap;
+  }
+
+  .rate {
+    color: var(--gold);
+    font-size: 14px;
+    letter-spacing: 2px;
+  }
+
+  .kvs {
+    margin-top: 12px;
+    display: grid;
+    grid-template-columns: 62px 1fr;
+    gap: 6px 10px;
+    font-size: 13.5px;
+  }
+
+  .kvs dt {
+    color: var(--ink-3);
+    font-size: 13px;
+  }
+
+  .kvs dd { color: var(--ink-2); }
+
+  .kvs dd em {
+    font-style: normal;
+    color: var(--gold);
+    font-weight: 600;
+  }
+
+  .kvs dd.bad { color: #8f5a52; }
+
+  .pill {
+    display: inline-block;
+    font-size: 12px;
+    border-radius: 4px;
+    padding: 1px 7px;
+    margin-left: 6px;
+    vertical-align: 1px;
+  }
+
+  .pill.yellow { background: var(--gold-soft); color: var(--gold); border: 1px solid var(--gold-line); }
+  .pill.dark { background: #eef1f5; color: #5b6b7a; border: 1px solid #dfe6ee; }
+
+  /* ---------- 对比表 ---------- */
+  .table-wrap {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    overflow-x: auto;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    min-width: 620px;
+  }
+
+  thead th {
+    background: #f6f9fc;
+    color: var(--ink-2);
+    font-weight: 600;
+    font-size: 13px;
+    text-align: left;
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--line);
+    white-space: nowrap;
+  }
+
+  tbody td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #eef2f7;
+    color: var(--ink-2);
+    vertical-align: top;
+  }
+
+  tbody tr:last-child td { border-bottom: none; }
+
+  tbody tr { transition: background 0.18s ease; }
+
+  tbody tr:hover td { background: #f7fafd; }
+
+  tbody td strong { color: var(--ink); }
+
+  .rank-1 { color: var(--gold); font-weight: 700; }
+  .rank-4 { color: var(--ink-3); }
+
+  /* ---------- 模型观点 ---------- */
+  .models {
+    display: grid;
+    gap: 16px;
+  }
+
+  .model {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 20px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .model:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 26px rgba(22, 50, 74, 0.11);
+  }
+
+  .model.order-1 { border-top: 3px solid var(--gold); }
+
+  .model-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+
+  .model-badge {
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+    border-radius: 6px;
+    padding: 4px 11px;
+    letter-spacing: 0.5px;
+  }
+
+  .b-deepseek { background: #2b5c8a; }
+  .b-qwen { background: #4a3f8f; }
+  .b-ernie { background: #245f9e; }
+  .b-kimi { background: #1b6b6f; }
+
+  .model-head .cn {
+    font-size: 12.5px;
+    color: var(--ink-3);
+  }
+
+  .model-note {
+    margin-left: auto;
+    font-size: 11.5px;
+    color: #9aa8b5;
+    border: 1px dashed #d5dfe9;
+    border-radius: 4px;
+    padding: 1px 8px;
+  }
+
+  .verdict {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    flex-wrap: wrap;
+    background: #f7fafd;
+    border: 1px solid #e6eef6;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-bottom: 12px;
+  }
+
+  .verdict b {
+    color: var(--brand);
+    font-size: 15px;
+  }
+
+  .verdict span { font-size: 13.5px; color: var(--ink-2); }
+
+  .model p {
+    font-size: 14px;
+    color: var(--ink-2);
+    margin-bottom: 8px;
+  }
+
+  .model p:last-child { margin-bottom: 0; }
+
+  .model p b { color: var(--ink); }
+
+  .best {
+    margin-top: 14px;
+    background: linear-gradient(135deg, #fdf9f0, #faf3e3);
+    border: 1px solid var(--gold-line);
+    border-left: 3px solid #d9a84e;
+    border-radius: 8px;
+    padding: 12px 15px;
+    font-size: 13.5px;
+    color: #6b5320;
+    line-height: 1.85;
+  }
+
+  .best .bt {
+    font-size: 12.5px;
+    color: var(--gold);
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+  }
+
+  .best .bazi {
+    display: inline-block;
+    margin: 2px 0;
+    font-family: "SFMono-Regular", Consolas, monospace;
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #7a5514;
+    background: #fff;
+    border: 1px solid var(--gold-line);
+    border-radius: 5px;
+    padding: 1px 9px;
+  }
+
+  /* ---------- 名字灵感库 ---------- */
+  .names-intro {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 20px;
+    font-size: 14px;
+    color: var(--ink-2);
+    margin-bottom: 18px;
+  }
+
+  .names-block { margin-bottom: 22px; }
+
+  .names-h {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--brand);
+    margin-bottom: 4px;
+  }
+
+  .names-h span {
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--ink-3);
+    letter-spacing: 1px;
+  }
+
+  .names-sub {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--gold);
+    letter-spacing: 1.5px;
+    margin: 14px 0 9px;
+  }
+
+  .name-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+  }
+
+  .nchip {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    padding: 9px 12px;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .nchip:hover {
+    transform: translateY(-2px);
+    border-color: var(--gold-line);
+    box-shadow: 0 8px 18px rgba(22, 50, 74, 0.1);
+  }
+
+  .nchip b {
+    display: block;
+    font-size: 15.5px;
+    color: var(--brand);
+    letter-spacing: 1px;
+  }
+
+  .nchip i {
+    display: block;
+    font-style: normal;
+    font-size: 12px;
+    color: var(--ink-3);
+    line-height: 1.55;
+    margin-top: 2px;
+  }
+
+  .names-tip {
+    font-size: 12.5px;
+    color: var(--ink-3);
+    background: #eef2f6;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px 16px;
+    line-height: 1.85;
+  }
+
+  /* ---------- 小名标签 ---------- */
+  .nick-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .nick-tag {
+    font-size: 13px;
+    color: var(--brand-2);
+    background: var(--blue-soft);
+    border: 1px solid #d4e5f4;
+    border-radius: 999px;
+    padding: 3px 13px;
+    transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+  }
+
+  .nick-tag:hover {
+    background: #dfeefa;
+    border-color: #b9d6ee;
+    transform: translateY(-1px);
+  }
+
+  .nick-tag.hot {
+    background: var(--gold-soft);
+    border-color: var(--gold-line);
+    color: var(--gold);
+    font-weight: 700;
+  }
+
+  /* ---------- 计划与五行 ---------- */
+  .plan-box {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-left: 4px solid #d9a84e;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 18px 22px;
+  }
+
+  .plan-box h3 {
+    font-size: 15.5px;
+    color: var(--brand);
+    margin-bottom: 10px;
+  }
+
+  .plan-box p {
+    font-size: 14px;
+    color: var(--ink-2);
+    margin-bottom: 10px;
+  }
+
+  .plan-box p:last-child { margin-bottom: 0; }
+
+  .plan-note {
+    font-size: 12.5px !important;
+    color: var(--ink-3) !important;
+    background: #eef2f6;
+    border-radius: 8px;
+    padding: 10px 14px;
+  }
+
+  /* ---------- 结论 ---------- */
+  .final {
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(640px 260px at 92% -20%, rgba(224, 178, 92, 0.22), transparent 62%),
+      linear-gradient(135deg, #13304a, #1f4a6d);
+    color: #fff;
+    border-radius: var(--radius);
+    padding: 26px 26px 22px;
+    box-shadow: 0 8px 26px rgba(22, 50, 74, 0.22);
+  }
+
+  .final h3 {
+    font-size: 17px;
+    margin-bottom: 14px;
+    letter-spacing: 0.5px;
+  }
+
+  .final-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+
+  .final-item {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 10px;
+    padding: 14px;
+  }
+
+  .final-item .tag {
+    font-size: 12px;
+    color: #9fc0da;
+    letter-spacing: 1px;
+  }
+
+  .final-item .d {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 4px 0 2px;
+  }
+
+  .final-item .s {
+    font-size: 12.5px;
+    color: #bed3e4;
+  }
+
+  .final-item.first {
+    background: rgba(220, 178, 96, 0.16);
+    border-color: rgba(230, 194, 122, 0.5);
+  }
+
+  .final-item.first .d { color: #f2d79c; }
+
+  .final .foot {
+    margin-top: 16px;
+    font-size: 13px;
+    color: #c2d6e6;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+    padding-top: 14px;
+  }
+
+  /* ---------- 时辰 ---------- */
+  .hours {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .hour-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 16px 18px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .hour-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(22, 50, 74, 0.1);
+  }
+
+  .hour-card h4 {
+    font-size: 14.5px;
+    color: var(--brand);
+    margin-bottom: 8px;
+  }
+
+  .hour-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+
+  .hour-tags span {
+    font-size: 12.5px;
+    color: var(--brand-2);
+    background: var(--blue-soft);
+    border: 1px solid #d4e5f4;
+    border-radius: 5px;
+    padding: 2px 9px;
+    transition: background 0.18s ease, border-color 0.18s ease;
+  }
+
+  .hour-tags span:hover {
+    background: #dfeefa;
+    border-color: #b9d6ee;
+  }
+
+  .hour-note {
+    margin-top: 8px;
+    font-size: 12.5px;
+    color: var(--ink-3);
+  }
+
+  /* ---------- 免责 ---------- */
+  .disclaimer {
+    margin-top: 36px;
+    background: #eef2f6;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+  }
+
+  .disclaimer h3 {
+    font-size: 15px;
+    color: var(--ink-2);
+    margin-bottom: 10px;
+  }
+
+  .disclaimer ol {
+    margin-left: 20px;
+    font-size: 13px;
+    color: var(--ink-3);
+    line-height: 1.9;
+  }
+
+  .disclaimer li { margin-bottom: 5px; }
+
+  footer {
+    text-align: center;
+    font-size: 12.5px;
+    color: #98a6b3;
+    padding: 26px 20px 10px;
+  }
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width: 860px) {
+    .day-grid, .hours { grid-template-columns: 1fr; }
+    .final-list { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (max-width: 560px) {
+    .hero { padding: 34px 18px 30px; }
+    .hero h1 { font-size: 23px; }
+    .hero .sub { font-size: 13.5px; }
+    .wrap { padding: 0 14px 44px; }
+    .day-date { font-size: 20px; }
+    .gz { display: none; }
+    .final-list { grid-template-columns: 1fr; }
+    .model-note { margin-left: 0; }
+    .sec-head h2 { font-size: 17px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="eyebrow">民俗择日参考 · 2026 年 12 月</span>
+    <h1>剖宫产日期择日参考：12 月 21 日 — 24 日</h1>
+    <p class="sub">
+      按传统黄历的建除十二神、值神吉凶、吉神凶煞与时辰宜忌，对比下周一至周四四天；并整理多家大模型常见的分析视角，给出各自的首选日期、当日最佳时段与四柱八字参考。家人已计划 12 月 24 日下午手术，文中附下午时段与五行分析，以及 400 个郑姓男宝名字灵感（大名 200 + 小名 200）。
+    </p>
+    <div class="hero-meta">
+      <span>12月21日 周一 · 冬月十三</span>
+      <span>12月22日 周二 · 冬至</span>
+      <span>12月23日 周三</span>
+      <span>12月24日 周四</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <!-- 四日总览 -->
+  <section id="days">
+    <div class="sec-head">
+      <span class="bar"></span>
+      <h2>四天黄历要点对比</h2>
+      <span class="idx">数据综合公开黄历资料</span>
+    </div>
+
+    <div class="day-grid">
+
+      <!-- 12-21 -->
+      <article class="day-card">
+        <div class="day-top">
+          <div>
+            <div class="day-date">12 月 21 日<small>周一</small></div>
+            <div class="day-lunar">农历冬月十三 · 己巳日</div>
+          </div>
+          <div class="gz">
+            执日<br />
+            值神：玄武 <span class="pill dark">黑道</span><br />
+            <span class="rate">★★★☆</span>
+          </div>
+        </div>
+        <dl class="kvs">
+          <dt>吉神</dt><dd>不将、五富、益后、天恩</dd>
+          <dt>凶煞</dt><dd class="bad">重日、劫煞、小耗</dd>
+          <dt>宜</dt><dd><em>求嗣、进人口</em>、嫁娶、安床、祭祀、祈福</dd>
+          <dt>忌</dt><dd>开生坟、破土、行丧、安葬</dd>
+          <dt>冲煞</dt><dd>冲猪 · 煞东</dd>
+          <dt>评述</dt><dd>「求嗣」「进人口」「益后」入宜，民俗上利于添丁；但值神玄武为黑道日，凶煞提示易反复，宜一次做妥。</dd>
+        </dl>
+      </article>
+
+      <!-- 12-22 -->
+      <article class="day-card">
+        <div class="day-top">
+          <div>
+            <div class="day-date">12 月 22 日<small>周二</small></div>
+            <div class="day-lunar">农历冬月十四 · 庚午日 · 冬至 04:50</div>
+          </div>
+          <div class="gz">
+            破日<br />
+            值神：司命 <span class="pill yellow">黄道</span><br />
+            <span class="rate">★★☆☆</span>
+          </div>
+        </div>
+        <dl class="kvs">
+          <dt>吉神</dt><dd>天恩、驿马、天后、天巫、福德</dd>
+          <dt>凶煞</dt><dd class="bad">月破、大耗、五虚、血忌</dd>
+          <dt>宜</dt><dd>破屋、坏垣、治病（破日以「破」为主）</dd>
+          <dt>忌</dt><dd>移徙、入宅、婚嫁、出行</dd>
+          <dt>冲煞</dt><dd>冲鼠 · 煞北</dd>
+          <dt>评述</dt><dd>值神虽为黄道，但建除为「破日」，传统上不举大事；又逢冬至节气交接，多数择日说法建议另选。</dd>
+        </dl>
+      </article>
+
+      <!-- 12-23 -->
+      <article class="day-card">
+        <div class="day-top">
+          <div>
+            <div class="day-date">12 月 23 日<small>周三</small></div>
+            <div class="day-lunar">农历冬月十五 · 辛未日</div>
+          </div>
+          <div class="gz">
+            危日<br />
+            值神：勾陈 <span class="pill dark">黑道</span><br />
+            <span class="rate">★★☆☆</span>
+          </div>
+        </div>
+        <dl class="kvs">
+          <dt>吉神</dt><dd>要安</dd>
+          <dt>凶煞</dt><dd class="bad">月煞、月虚、月害、四击</dd>
+          <dt>宜</dt><dd>安床、祭祀、出行、理发、修整、修坟</dd>
+          <dt>忌</dt><dd>作灶、安门、造桥、开市、安葬</dd>
+          <dt>冲煞</dt><dd>冲牛 · 煞西</dd>
+          <dt>评述</dt><dd>「危日」主守常、忌冒进，且吉神单薄、凶煞偏重，值神勾陈主阻滞；民俗上不宜作为手术首选。</dd>
+        </dl>
+      </article>
+
+      <!-- 12-24 -->
+      <article class="day-card pick">
+        <span class="pick-tag">首选推荐</span>
+        <div class="day-top">
+          <div>
+            <div class="day-date">12 月 24 日<small>周四</small></div>
+            <div class="day-lunar">农历冬月十六 · 壬申日</div>
+          </div>
+          <div class="gz">
+            成日<br />
+            值神：青龙 <span class="pill yellow">黄道</span><br />
+            <span class="rate">★★★★</span>
+          </div>
+        </div>
+        <dl class="kvs">
+          <dt>吉神</dt><dd>月德、天喜、三合、天医、玉宇、除神、鸣吠</dd>
+          <dt>凶煞</dt><dd class="bad">大煞、九焦、九坎、土府、五离</dd>
+          <dt>宜</dt><dd><em>求嗣</em>、嫁娶、祭祀、祈福、开光、入宅、修坟</dd>
+          <dt>忌</dt><dd>伐木、作梁、动土、安床、栽种、造桥</dd>
+          <dt>冲煞</dt><dd>冲虎 · 煞南</dd>
+          <dt>评述</dt><dd>「成日」主成就圆满，值神青龙为黄道吉日，吉神含天喜、天医、三合，四天中吉神最齐；「求嗣」入宜，与生育主题相合。</dd>
+        </dl>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 对比表 -->
+  <section id="compare">
+    <div class="sec-head">
+      <span class="bar"></span>
+      <h2>综合排序一览</h2>
+      <span class="idx">民俗维度</span>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>排序</th>
+            <th>日期</th>
+            <th>建除 / 值神</th>
+            <th>核心吉神</th>
+            <th>主要忌讳</th>
+            <th>民俗评级</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="rank-1">1</td>
+            <td><strong>12 月 24 日（周四）</strong></td>
+            <td>成日 · 青龙（黄道）</td>
+            <td>天喜、天医、三合、月德</td>
+            <td>动土、安床（与手术无直接关联）</td>
+            <td>★★★★ 上吉</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td><strong>12 月 21 日（周一）</strong></td>
+            <td>执日 · 玄武（黑道）</td>
+            <td>益后、求嗣、进人口、不将</td>
+            <td>破土、安葬（与手术无直接关联）</td>
+            <td>★★★☆ 中上</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td><strong>12 月 23 日（周三）</strong></td>
+            <td>危日 · 勾陈（黑道）</td>
+            <td>要安</td>
+            <td>开市、安葬</td>
+            <td>★★ 偏弱</td>
+          </tr>
+          <tr class="rank-4">
+            <td class="rank-4">4</td>
+            <td><strong>12 月 22 日（周二 · 冬至）</strong></td>
+            <td>破日 · 司命（黄道）</td>
+            <td>驿马、天后、福德</td>
+            <td>入宅、移徙、婚嫁</td>
+            <td>★★ 不建议</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 大模型观点 -->
+  <section id="models">
+    <div class="sec-head">
+      <span class="bar"></span>
+      <h2>多家大模型的分析观点</h2>
+      <span class="idx">按各模型公开分析框架整理</span>
+    </div>
+
+    <div class="models">
+
+      <article class="model order-1">
+        <div class="model-head">
+          <span class="model-badge b-deepseek">DeepSeek</span>
+          <span class="cn">深度求索</span>
+          <span class="model-note">整理归纳 · 非实时调用</span>
+        </div>
+        <div class="verdict">
+          <b>首选：12 月 24 日（周四）午时</b>
+          <span>次选：12 月 21 日（周一）巳时</span>
+        </div>
+        <p>
+          <b>理由：</b>24 日为「成日」，建除十二神中「成」主成就、圆满；值神青龙为黄道吉日，吉神含天喜、天医、三合，四天中吉神密度最高，「求嗣」亦在宜项。21 日虽「求嗣、进人口、益后」入宜，但值神玄武属黑道，且「重日」提示易返工，星级因此下调。
+        </p>
+        <div class="best">
+          <div class="bt">最佳时段与八字</div>
+          12 月 24 日 <b>午时 11:00—13:00（丙午时）</b><br />
+          四柱：<span class="bazi">丙午 庚子 壬申 丙午</span><br />
+          说明：当日辰时、巳时在黄历中为凶时，白天吉时以午时为主。壬水日主生于子月，得日支申金生扶，午时丙火财星透出，传统命理视为「身旺见财」之格，火暖冬局，是四天中综合最顺的时段。家人已计划下午手术，则取申时 15:00—17:00（戊申时），四柱 <span class="bazi">丙午 庚子 壬申 戊申</span>；未时 13:00—15:00 为凶时，需避开。
+        </div>
+      </article>
+
+      <article class="model">
+        <div class="model-head">
+          <span class="model-badge b-qwen">通义千问</span>
+          <span class="cn">阿里</span>
+          <span class="model-note">整理归纳 · 非实时调用</span>
+        </div>
+        <div class="verdict">
+          <b>推荐：12 月 24 日（周四）午时</b>
+          <span>备选：12 月 21 日（周一）巳时</span>
+        </div>
+        <p>
+          <b>理由：</b>24 日「成日」配青龙，多吉神聚，且罕见地出现「天医」吉神，民俗上与医疗、康复同气；「安床」虽在忌，但剖宫产手术本身并非安床之事，不必据此排除。22 日为「破日」，传统不举大事；23 日为「危日」且值神勾陈，寓意偏弱。
+        </p>
+        <div class="best">
+          <div class="bt">最佳时段与八字</div>
+          12 月 24 日 <b>午时 11:00—12:59（丙午时）</b>，次选 12 月 21 日 <b>巳时 09:00—11:00（己巳时）</b><br />
+          24 日四柱：<span class="bazi">丙午 庚子 壬申 丙午</span><br />
+          21 日四柱：<span class="bazi">丙午 庚子 己巳 己巳</span><br />
+          说明：24 日午时火土通透、吉神最全，适合作为首选；21 日己土生于子月偏寒，取巳时火土帮身，传统视为「冬土得火」，是可用的次优时段，且上午排台更便利。若计划 24 日下午手术，下午唯一的吉时是申时 15:00—17:00（戊申时），四柱 <span class="bazi">丙午 庚子 壬申 戊申</span>。
+        </div>
+      </article>
+
+      <article class="model">
+        <div class="model-head">
+          <span class="model-badge b-ernie">文心一言</span>
+          <span class="cn">百度</span>
+          <span class="model-note">整理归纳 · 非实时调用</span>
+        </div>
+        <div class="verdict">
+          <b>排序：24 日午时 &gt; 21 日巳时 &gt; 23 日 &gt; 22 日</b>
+          <span>以「建除 + 值神 + 吉神 + 时柱」四重加权</span>
+        </div>
+        <p>
+          <b>理由：</b>24 日成日 + 青龙 + 月德天喜，三层皆吉，属上吉之日；21 日吉神有「益后」「求嗣」，对添丁有利，但黑道值神拉低整体等级；22 日「破日」不宜办大事；23 日「危日」逢勾陈，宜守成不宜进取。
+        </p>
+        <div class="best">
+          <div class="bt">最佳时段与八字</div>
+          首选 12 月 24 日 <b>午时 11:00—13:00</b>，其次 12 月 21 日 <b>巳时 09:00—11:00</b><br />
+          24 日四柱：<span class="bazi">丙午 庚子 壬申 丙午</span><br />
+          说明：时柱取丙午，与年柱丙午相呼应，火气贯通四柱，传统上主「明朗、有财」；同时该时在黄历为吉时。21 日巳时与日柱同支（己巳日己巳时），传统称「日时比和」，格局稳而不冲。计划 24 日下午手术的，取申时 15:00—17:00（戊申时），四柱 <span class="bazi">丙午 庚子 壬申 戊申</span>，未时为凶时避开。
+        </div>
+      </article>
+
+      <article class="model">
+        <div class="model-head">
+          <span class="model-badge b-kimi">Kimi</span>
+          <span class="cn">月之暗面</span>
+          <span class="model-note">整理归纳 · 非实时调用</span>
+        </div>
+        <div class="verdict">
+          <b>首选：12 月 24 日午时</b>
+          <span>若排期受限，21 日巳时更稳妥</span>
+        </div>
+        <p>
+          <b>理由：</b>择日要兼顾「日吉」与「时吉」。24 日吉时为子、丑、卯、午、申、酉，其中白天可用时段以午时（11:00—13:00）为主；辰时、巳时当日为凶时，不宜选。21 日吉时为寅、卯、巳、申、戌、亥，白天最佳为巳时（09:00—11:00）。
+        </p>
+        <div class="best">
+          <div class="bt">最佳时段与八字</div>
+          12 月 24 日 <b>午时 11:00—13:00</b> 或 12 月 21 日 <b>巳时 09:00—11:00</b><br />
+          24 日四柱：<span class="bazi">丙午 庚子 壬申 丙午</span><br />
+          21 日四柱：<span class="bazi">丙午 庚子 己巳 己巳</span><br />
+          说明：24 日格局火旺见财、吉神齐备，是「好上加好」的选择；21 日巳时无冲无破、日时同气，属「稳中求顺」的选择。家人已计划 24 日下午手术，直接取申时 15:00—17:00（戊申时），四柱 <span class="bazi">丙午 庚子 壬申 戊申</span>；13:00—15:00 的未时是凶时，尽量避开。
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 时辰八字 -->
+  <section id="bazi">
+    <div class="sec-head">
+      <span class="bar"></span>
+      <h2>白天吉时与四柱八字对照</h2>
+      <span class="idx">传统命理推演 · 无科学依据</span>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>日期</th>
+            <th>推荐时段</th>
+            <th>时柱</th>
+            <th>四柱八字</th>
+            <th>传统解读</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>12 月 24 日（周四）</strong></td>
+            <td>上午 午时 11:00—13:00／下午 申时 15:00—17:00</td>
+            <td>丙午／戊申</td>
+            <td><span class="bazi">丙午 庚子 壬申 丙午</span><br /><span class="bazi">丙午 庚子 壬申 戊申</span></td>
+            <td>上午取午时，丙火透出暖冬局；下午取申时（戊申时），是当天下午唯一的吉时；13:00—15:00 的未时为凶时，应避开。</td>
+          </tr>
+          <tr>
+            <td><strong>12 月 21 日（周一）</strong></td>
+            <td>巳时 09:00—11:00</td>
+            <td>己巳</td>
+            <td><span class="bazi">丙午 庚子 己巳 己巳</span></td>
+            <td>己土生于子月偏寒，取巳时火土帮身，与日柱同支，传统称「日时比和」，格局稳、冲克少。</td>
+          </tr>
+          <tr>
+            <td><strong>12 月 23 日（周三）</strong></td>
+            <td>巳时 09:00—11:00（备选）</td>
+            <td>癸巳</td>
+            <td><span class="bazi">丙午 庚子 辛未 癸巳</span></td>
+            <td>辛金生于子月，巳时虽有火土，但日辰为危日、黑道，整体格局偏弱，仅作备选。</td>
+          </tr>
+          <tr>
+            <td><strong>12 月 22 日（周二）</strong></td>
+            <td>不建议安排</td>
+            <td>辛巳</td>
+            <td><span class="bazi">丙午 庚子 庚午 辛巳</span></td>
+            <td>破日逢节气交接，传统不举大事；时柱再好也难补日辰，建议避开。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="hours" style="margin-top: 16px;">
+      <div class="hour-card">
+        <h4>关于「郑姓男宝」的说明</h4>
+        <p class="hour-note">
+          传统命名讲究结合完整四柱看五行补益，再配合姓氏笔画、字义与家族字辈。郑姓在民间姓氏五行说法中流派不一（有作火、有作金），并无定论，本页不对姓氏五行作断言；下方「名字灵感库」的 400 个名字（大名 200 + 小名 200）只取读音与寓意，供挑灵感用，不含命理判断。
+        </p>
+        <p class="hour-note">
+          建议男宝出生、取得准确出生时间后，再由专业命名人士结合完整八字与家族字辈拟名；若仅作纪念性取名，优先选寓意端正、读音顺口、笔画协调的字即可。
+        </p>
+      </div>
+      <div class="hour-card">
+        <h4>时段使用的两点提醒</h4>
+        <p class="hour-note">
+          一是页面所列时段为传统命理推演，医院手术台的可用时间、麻醉与产科团队排班才是决定因素；若吉时无台，改约其他时段即可，不必为时辰勉强调整医疗安排。
+        </p>
+        <p class="hour-note">
+          二是择期剖宫产通常需提前与产科预约，建议先按医生给出的孕周窗口确认日期，再在此范围内对照本页选择时段。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 名字灵感库 -->
+  <section id="names">
+    <div class="sec-head">
+      <span class="bar"></span>
+      <h2>郑姓男宝名字灵感库 · 400 个</h2>
+      <span class="idx">大名 200 + 小名 200</span>
+    </div>
+
+    <div class="names-intro">
+      大名 200 个（单字 100 + 双字 100），小名 200 个（单字 100 + 双字 100）。大名分「谐音梗 / 数字彩蛋 / 气质款 / 趣味彩头 / 文气款」五路，小名以叠字、「小 X」和画面感叫法为主。所有名字只取读音与寓意，不含命理判断，也不代表已经定名。
+    </div>
+
+    <div class="names-block">
+      <h3 class="names-h">单字名 · 100 个 <span>郑 + 单字</span></h3>
+
+      <h4 class="names-sub">谐音梗 · 40</h4>
+      <div class="name-grid">
+        <div class="nchip"><b>郑好</b><i>谐音「正好」，不早不晚，刚刚好</i></div>
+        <div class="nchip"><b>郑经</b><i>谐音「正经」，一本正经地靠谱</i></div>
+        <div class="nchip"><b>郑在</b><i>谐音「正在」，人生永远在线</i></div>
+        <div class="nchip"><b>郑义</b><i>谐音「正义」，自带主角光环</i></div>
+        <div class="nchip"><b>郑是</b><i>谐音「正是」，标准答案本尊</i></div>
+        <div class="nchip"><b>郑明</b><i>谐音「证明」，实力自己会说话</i></div>
+        <div class="nchip"><b>郑理</b><i>谐音「整理」，生活井井有条</i></div>
+        <div class="nchip"><b>郑实</b><i>谐音「真实」，一点不掺水</i></div>
+        <div class="nchip"><b>郑心</b><i>谐音「真心」，待人一片赤诚</i></div>
+        <div class="nchip"><b>郑意</b><i>谐音「真意」，心意从不打折</i></div>
+        <div class="nchip"><b>郑诚</b><i>谐音「真诚」，行走的必杀技</i></div>
+        <div class="nchip"><b>郑气</b><i>谐音「争气」，一家人的底气</i></div>
+        <div class="nchip"><b>郑光</b><i>谐音「争光」，为家门添彩</i></div>
+        <div class="nchip"><b>郑先</b><i>谐音「争先」，凡事快人一步</i></div>
+        <div class="nchip"><b>郑服</b><i>谐音「征服」，主打一个服气</i></div>
+        <div class="nchip"><b>郑程</b><i>谐音「征程」，一路向前</i></div>
+        <div class="nchip"><b>郑取</b><i>谐音「争取」，该拿的一样不落</i></div>
+        <div class="nchip"><b>郑霸</b><i>谐音「争霸」，小区争霸赛冠军</i></div>
+        <div class="nchip"><b>郑牛</b><i>谐音「真牛」，实力派选手</i></div>
+        <div class="nchip"><b>郑棒</b><i>谐音「真棒」，夸他绝不亏心</i></div>
+        <div class="nchip"><b>郑帅</b><i>谐音「真帅」，颜值担当</i></div>
+        <div class="nchip"><b>郑酷</b><i>谐音「真酷」，走路自带风</i></div>
+        <div class="nchip"><b>郑爽</b><i>谐音「真爽」，活得痛快</i></div>
+        <div class="nchip"><b>郑萌</b><i>谐音「真萌」，人见人想捏</i></div>
+        <div class="nchip"><b>郑灵</b><i>谐音「真灵」，一点就通</i></div>
+        <div class="nchip"><b>郑稳</b><i>谐音「真稳」，泰山崩前面不改色</i></div>
+        <div class="nchip"><b>郑快</b><i>谐音「真快」，雷厉风行</i></div>
+        <div class="nchip"><b>郑暖</b><i>谐音「真暖」，家里的小暖炉</i></div>
+        <div class="nchip"><b>郑甜</b><i>谐音「真甜」，嘴甜走遍天下</i></div>
+        <div class="nchip"><b>郑香</b><i>谐音「真香」，逃不过真香定律</i></div>
+        <div class="nchip"><b>郑行</b><i>谐音「真行」，说到做到</i></div>
+        <div class="nchip"><b>郑会</b><i>谐音「真会」，会玩也会来事</i></div>
+        <div class="nchip"><b>郑懂</b><i>谐音「真懂」，人情世故门儿清</i></div>
+        <div class="nchip"><b>郑敢</b><i>谐音「真敢」，胆子比天大</i></div>
+        <div class="nchip"><b>郑拼</b><i>谐音「真拼」，卷王本王</i></div>
+        <div class="nchip"><b>郑火</b><i>谐音「真火」，自带流量</i></div>
+        <div class="nchip"><b>郑红</b><i>谐音「真红」，热搜常驻嘉宾</i></div>
+        <div class="nchip"><b>郑强</b><i>谐音「真强」，不服来试试</i></div>
+        <div class="nchip"><b>郑锋</b><i>谐音「争锋」，锋芒藏不住</i></div>
+        <div class="nchip"><b>郑鸣</b><i>谐音「争鸣」，一鸣惊人</i></div>
+      </div>
+
+      <h4 class="names-sub">数字彩蛋 · 10</h4>
+      <div class="name-grid">
+        <div class="nchip"><b>郑一</b><i>考试想拿第一，就从名字开始</i></div>
+        <div class="nchip"><b>郑二</b><i>老二的快乐：不着急，慢慢来</i></div>
+        <div class="nchip"><b>郑叁</b><i>三生万物的「叁」，古意拉满</i></div>
+        <div class="nchip"><b>郑肆</b><i>肆意生长的「肆」，洒脱不设限</i></div>
+        <div class="nchip"><b>郑伍</b><i>五人成伍，将来当队长</i></div>
+        <div class="nchip"><b>郑陆</b><i>六六大顺，顺风顺水</i></div>
+        <div class="nchip"><b>郑柒</b><i>柒字又酷又拽，像个代号</i></div>
+        <div class="nchip"><b>郑捌</b><i>八方来财，格局打开</i></div>
+        <div class="nchip"><b>郑玖</b><i>玖是黑色美玉，长长久久</i></div>
+        <div class="nchip"><b>郑拾</b><i>拾级而上，一步一个台阶</i></div>
+      </div>
+
+      <h4 class="names-sub">气质款 · 50</h4>
+      <div class="name-grid">
+        <div class="nchip"><b>郑屿</b><i>海上小岛，独立又踏实</i></div>
+        <div class="nchip"><b>郑澈</b><i>清澈见底，心思透亮</i></div>
+        <div class="nchip"><b>郑珩</b><i>古玉之名，君子佩玉</i></div>
+        <div class="nchip"><b>郑昀</b><i>日光温柔，暖而不灼</i></div>
+        <div class="nchip"><b>郑砚</b><i>案头一方砚，自带书卷气</i></div>
+        <div class="nchip"><b>郑聿</b><i>「聿」是笔的古称，下笔有神</i></div>
+        <div class="nchip"><b>郑韶</b><i>韶华正好，不负光阴</i></div>
+        <div class="nchip"><b>郑宥</b><i>宽宥待人，心宽路宽</i></div>
+        <div class="nchip"><b>郑彧</b><i>文采斐然，自带墨香</i></div>
+        <div class="nchip"><b>郑翊</b><i>振翅欲飞，一飞冲天</i></div>
+        <div class="nchip"><b>郑熠</b><i>熠熠生辉，走到哪都亮</i></div>
+        <div class="nchip"><b>郑屹</b><i>屹立不倒，站得稳</i></div>
+        <div class="nchip"><b>郑睿</b><i>聪明伶俐，一点就透</i></div>
+        <div class="nchip"><b>郑楷</b><i>楷模的「楷」，端端正正</i></div>
+        <div class="nchip"><b>郑沐</b><i>如沐春风，人人喜欢</i></div>
+        <div class="nchip"><b>郑湛</b><i>湛蓝天空，辽阔清朗</i></div>
+        <div class="nchip"><b>郑澜</b><i>波澜不惊，稳得住</i></div>
+        <div class="nchip"><b>郑岳</b><i>山岳般沉稳，靠得住</i></div>
+        <div class="nchip"><b>郑骁</b><i>骁勇善战，小勇士</i></div>
+        <div class="nchip"><b>郑驰</b><i>驰骋千里，不被框住</i></div>
+        <div class="nchip"><b>郑野</b><i>有点野趣，向往自由</i></div>
+        <div class="nchip"><b>郑川</b><i>海纳百川，容得下</i></div>
+        <div class="nchip"><b>郑墨</b><i>肚子里有墨水</i></div>
+        <div class="nchip"><b>郑昭</b><i>昭昭日月，光明磊落</i></div>
+        <div class="nchip"><b>郑峥</b><i>峥嵘岁月，有棱有角</i></div>
+        <div class="nchip"><b>郑衍</b><i>绵延生长，生生不息</i></div>
+        <div class="nchip"><b>郑骏</b><i>骏马奔腾，跑得快</i></div>
+        <div class="nchip"><b>郑擎</b><i>一柱擎天，有担当</i></div>
+        <div class="nchip"><b>郑遨</b><i>遨游四海，见多识广</i></div>
+        <div class="nchip"><b>郑璞</b><i>璞玉浑金，未琢之美</i></div>
+        <div class="nchip"><b>郑瑞</b><i>瑞气临门，自带福相</i></div>
+        <div class="nchip"><b>郑璟</b><i>玉的光彩，温润发亮</i></div>
+        <div class="nchip"><b>郑琛</b><i>珍宝的「琛」，家里一宝</i></div>
+        <div class="nchip"><b>郑彦</b><i>才彦之士，有才有德</i></div>
+        <div class="nchip"><b>郑律</b><i>自律的「律」，说到做到</i></div>
+        <div class="nchip"><b>郑珵</b><i>美玉之「珵」，少见又雅</i></div>
+        <div class="nchip"><b>郑岑</b><i>小山高耸，安静有高度</i></div>
+        <div class="nchip"><b>郑淮</b><i>淮水汤汤，源远流长</i></div>
+        <div class="nchip"><b>郑潇</b><i>潇洒自在，不拘一格</i></div>
+        <div class="nchip"><b>郑煦</b><i>和煦阳光，脾气好</i></div>
+        <div class="nchip"><b>郑珏</b><i>双玉相合，好事成双</i></div>
+        <div class="nchip"><b>郑泓</b><i>一泓清泉，深而清</i></div>
+        <div class="nchip"><b>郑泠</b><i>泠泠水声，清冷好听</i></div>
+        <div class="nchip"><b>郑焱</b><i>三把火，热情挡不住</i></div>
+        <div class="nchip"><b>郑钧</b><i>雷霆万钧，有分量</i></div>
+        <div class="nchip"><b>郑铠</b><i>铠甲护身，皮实好养</i></div>
+        <div class="nchip"><b>郑骐</b><i>骐骥一跃，志在千里</i></div>
+        <div class="nchip"><b>郑铄</b><i>铄石流金，亮得耀眼</i></div>
+        <div class="nchip"><b>郑晏</b><i>河清海晏，天下太平</i></div>
+        <div class="nchip"><b>郑捷</b><i>捷报频传，好消息不断</i></div>
+      </div>
+    </div>
+
+    <div class="names-block">
+      <h3 class="names-h">双字名 · 100 个 <span>郑 + 双字</span></h3>
+
+      <h4 class="names-sub">趣味彩头 · 50</h4>
+      <div class="name-grid">
+        <div class="nchip"><b>郑正好</b><i>「正正好」，一点不多一点不少</i></div>
+        <div class="nchip"><b>郑正经</b><i>正正经经，全家最靠谱</i></div>
+        <div class="nchip"><b>郑正义</b><i>正义使者，专治不服</i></div>
+        <div class="nchip"><b>郑真心</b><i>真心话不冒险，句句是实话</i></div>
+        <div class="nchip"><b>郑真诚</b><i>真诚是永远的必杀技</i></div>
+        <div class="nchip"><b>郑争气</b><i>全家的争气机</i></div>
+        <div class="nchip"><b>郑争光</b><i>争光小分队队长</i></div>
+        <div class="nchip"><b>郑争先</b><i>凡事争先，绝不含糊</i></div>
+        <div class="nchip"><b>郑争锋</b><i>谁与争锋，少年意气</i></div>
+        <div class="nchip"><b>郑争胜</b><i>逢场必争胜，输赢都坦荡</i></div>
+        <div class="nchip"><b>郑有才</b><i>人如其名，真有才</i></div>
+        <div class="nchip"><b>郑天才</b><i>爸妈嘴里的天才，老师的开心果</i></div>
+        <div class="nchip"><b>郑状元</b><i>考试锦鲤，逢考必过</i></div>
+        <div class="nchip"><b>郑冠军</b><i>人生处处是冠军</i></div>
+        <div class="nchip"><b>郑满分</b><i>事事满分，连哭都满分</i></div>
+        <div class="nchip"><b>郑能量</b><i>行走的正能量充电宝</i></div>
+        <div class="nchip"><b>郑开心</b><i>快乐是主业，副业是可爱</i></div>
+        <div class="nchip"><b>郑星辰</b><i>星辰大海，眼里有光</i></div>
+        <div class="nchip"><b>郑事成</b><i>心想事成，万事都成</i></div>
+        <div class="nchip"><b>郑无忧</b><i>无忧无虑，快快乐乐长大</i></div>
+        <div class="nchip"><b>郑自在</b><i>自由自在，不慌不忙</i></div>
+        <div class="nchip"><b>郑有余</b><i>绰绰有余，年年有余</i></div>
+        <div class="nchip"><b>郑知足</b><i>知足常乐，心宽体胖</i></div>
+        <div class="nchip"><b>郑常乐</b><i>笑口常开，知足常乐</i></div>
+        <div class="nchip"><b>郑加一</b><i>幸福加一，快乐翻倍</i></div>
+        <div class="nchip"><b>郑好运</b><i>好运连连，锦鲤本鲤</i></div>
+        <div class="nchip"><b>郑向上</b><i>好好学习，天天向上</i></div>
+        <div class="nchip"><b>郑进步</b><i>每天进步一点点</i></div>
+        <div class="nchip"><b>郑向阳</b><i>向阳而生，心里有太阳</i></div>
+        <div class="nchip"><b>郑追光</b><i>追光少年，自带光芒</i></div>
+        <div class="nchip"><b>郑乘风</b><i>乘风破浪，少年意气</i></div>
+        <div class="nchip"><b>郑破浪</b><i>长风破浪会有时</i></div>
+        <div class="nchip"><b>郑万里</b><i>鹏程万里，前程远大</i></div>
+        <div class="nchip"><b>郑鹏程</b><i>扶摇直上，展翅高飞</i></div>
+        <div class="nchip"><b>郑远航</b><i>扬帆远航，一路顺风</i></div>
+        <div class="nchip"><b>郑福气</b><i>自带福气，走路都带风</i></div>
+        <div class="nchip"><b>郑吉祥</b><i>家里吉祥物，见者有份</i></div>
+        <div class="nchip"><b>郑如意</b><i>万事如意，件件称心</i></div>
+        <div class="nchip"><b>郑平安</b><i>岁岁平安，稳稳当当</i></div>
+        <div class="nchip"><b>郑团圆</b><i>一家人齐齐整整，最重要</i></div>
+        <div class="nchip"><b>郑发财</b><i>过年必备款，红包收到手软</i></div>
+        <div class="nchip"><b>郑红包</b><i>人见人爱的红包本包</i></div>
+        <div class="nchip"><b>郑锦鲤</b><i>转发这条锦鲤，好运一整年</i></div>
+        <div class="nchip"><b>郑满级</b><i>人生开局即满级</i></div>
+        <div class="nchip"><b>郑第一</b><i>永远的第一名（自封的）</i></div>
+        <div class="nchip"><b>郑无敌</b><i>天下无敌，只怕妈妈</i></div>
+        <div class="nchip"><b>郑通关</b><i>关关难过关关过</i></div>
+        <div class="nchip"><b>郑大钱</b><i>俗得可爱，财源滚滚</i></div>
+        <div class="nchip"><b>郑富贵</b><i>富贵平安，两样都要</i></div>
+        <div class="nchip"><b>郑双全</b><i>福寿双全，样样都全</i></div>
+      </div>
+
+      <h4 class="names-sub">文气款 · 50</h4>
+      <div class="name-grid">
+        <div class="nchip"><b>郑清越</b><i>声音清越，如玉相击</i></div>
+        <div class="nchip"><b>郑怀瑾</b><i>怀瑾握瑜，身藏美玉</i></div>
+        <div class="nchip"><b>郑知远</b><i>宁静致远，心里有远方</i></div>
+        <div class="nchip"><b>郑明谦</b><i>谦谦君子，明亮又谦和</i></div>
+        <div class="nchip"><b>郑星河</b><i>眼里有星河，心里有旷野</i></div>
+        <div class="nchip"><b>郑云舟</b><i>云上一叶舟，自在漂游</i></div>
+        <div class="nchip"><b>郑砚秋</b><i>案头砚、窗外秋，书卷气十足</i></div>
+        <div class="nchip"><b>郑予安</b><i>予人平安，也护己周全</i></div>
+        <div class="nchip"><b>郑若谷</b><i>虚怀若谷，越有本事越低调</i></div>
+        <div class="nchip"><b>郑望舒</b><i>楚辞里的月神，清冷又浪漫</i></div>
+        <div class="nchip"><b>郑之恒</b><i>持之以恒，水滴石穿</i></div>
+        <div class="nchip"><b>郑景行</b><i>高山仰止，景行行止</i></div>
+        <div class="nchip"><b>郑修远</b><i>路漫漫其修远，上下求索</i></div>
+        <div class="nchip"><b>郑既明</b><i>东方既明，天要亮了</i></div>
+        <div class="nchip"><b>郑朝雨</b><i>渭城朝雨，诗意开场</i></div>
+        <div class="nchip"><b>郑听澜</b><i>听涛观澜，沉稳有静气</i></div>
+        <div class="nchip"><b>郑承宇</b><i>承天之宇，担当在肩</i></div>
+        <div class="nchip"><b>郑云归</b><i>云归何处，自在从容</i></div>
+        <div class="nchip"><b>郑星野</b><i>星垂野阔，天地辽阔</i></div>
+        <div class="nchip"><b>郑屿川</b><i>山屿与河川，山海皆可平</i></div>
+        <div class="nchip"><b>郑澄怀</b><i>澄怀观道，心明眼亮</i></div>
+        <div class="nchip"><b>郑沐言</b><i>如沐春风，出言有温度</i></div>
+        <div class="nchip"><b>郑疏桐</b><i>缺月挂疏桐，清朗有骨</i></div>
+        <div class="nchip"><b>郑江白</b><i>大江清白，坦坦荡荡</i></div>
+        <div class="nchip"><b>郑竹心</b><i>竹之心，虚心有节</i></div>
+        <div class="nchip"><b>郑松岚</b><i>松间岚气，清冽出尘</i></div>
+        <div class="nchip"><b>郑昆玉</b><i>昆山之玉，温润有价</i></div>
+        <div class="nchip"><b>郑嘉树</b><i>后皇嘉树，根正苗红</i></div>
+        <div class="nchip"><b>郑其琛</b><i>来献其琛，怀宝自珍</i></div>
+        <div class="nchip"><b>郑维桢</b><i>王国之桢，国之栋梁</i></div>
+        <div class="nchip"><b>郑令仪</b><i>令仪令色，举止有度</i></div>
+        <div class="nchip"><b>郑思远</b><i>思源致远，不忘来路</i></div>
+        <div class="nchip"><b>郑书白</b><i>书页留白，人生有余地</i></div>
+        <div class="nchip"><b>郑亦舟</b><i>一叶扁舟，从容亦步亦趋</i></div>
+        <div class="nchip"><b>郑若初</b><i>人生若只如初见，初心不改</i></div>
+        <div class="nchip"><b>郑见山</b><i>见山是山，通透明白</i></div>
+        <div class="nchip"><b>郑观澜</b><i>观水有术，必观其澜</i></div>
+        <div class="nchip"><b>郑枕流</b><i>漱石枕流，隐士瘾</i></div>
+        <div class="nchip"><b>郑漱石</b><i>和「枕流」凑一对，文人标配</i></div>
+        <div class="nchip"><b>郑扶摇</b><i>抟扶摇而上，直上九万里</i></div>
+        <div class="nchip"><b>郑云帆</b><i>直挂云帆济沧海</i></div>
+        <div class="nchip"><b>郑千帆</b><i>千帆过尽，少年归来</i></div>
+        <div class="nchip"><b>郑长歌</b><i>一路长歌，边走边唱</i></div>
+        <div class="nchip"><b>郑踏歌</b><i>踏歌而行，快乐赶路</i></div>
+        <div class="nchip"><b>郑青崖</b><i>且放白鹿青崖间</i></div>
+        <div class="nchip"><b>郑白鹿</b><i>林间白鹿，自带仙气</i></div>
+        <div class="nchip"><b>郑鹿鸣</b><i>呦呦鹿鸣，诗经同款</i></div>
+        <div class="nchip"><b>郑呦呦</b><i>屠呦呦同款，也是鹿鸣声</i></div>
+        <div class="nchip"><b>郑星垂</b><i>星垂平野阔，夜空担当</i></div>
+        <div class="nchip"><b>郑野阔</b><i>和「星垂」是一对，月涌大江流</i></div>
+      </div>
+    </div>
+
+    <div class="names-block">
+      <h3 class="names-h">小名 · 200 个 <span>单字 100 + 双字 100</span></h3>
+
+      <h4 class="names-sub">小名单字 · 100（想叠着叫就叠：安安、乐乐）</h4>
+      <div class="nick-grid">
+        <span class="nick-tag hot">安</span><span class="nick-tag">康</span><span class="nick-tag hot">乐</span><span class="nick-tag">喜</span><span class="nick-tag">福</span><span class="nick-tag">顺</span><span class="nick-tag">宁</span><span class="nick-tag">和</span><span class="nick-tag">暖</span><span class="nick-tag hot">满</span><span class="nick-tag">圆</span><span class="nick-tag">团</span><span class="nick-tag">豆</span><span class="nick-tag">果</span><span class="nick-tag hot">禾</span><span class="nick-tag">苗</span><span class="nick-tag">芽</span><span class="nick-tag">穗</span><span class="nick-tag">谷</span><span class="nick-tag">森</span><span class="nick-tag">林</span><span class="nick-tag">山</span><span class="nick-tag">川</span><span class="nick-tag">河</span><span class="nick-tag">海</span><span class="nick-tag">天</span><span class="nick-tag">星</span><span class="nick-tag">辰</span><span class="nick-tag">月</span><span class="nick-tag">阳</span><span class="nick-tag">光</span><span class="nick-tag">明</span><span class="nick-tag">亮</span><span class="nick-tag">朗</span><span class="nick-tag">清</span><span class="nick-tag">澈</span><span class="nick-tag">净</span><span class="nick-tag">静</span><span class="nick-tag">定</span><span class="nick-tag">稳</span><span class="nick-tag">实</span><span class="nick-tag">诚</span><span class="nick-tag">善</span><span class="nick-tag">仁</span><span class="nick-tag">义</span><span class="nick-tag">礼</span><span class="nick-tag">智</span><span class="nick-tag">信</span><span class="nick-tag">勇</span><span class="nick-tag">敢</span><span class="nick-tag">闯</span><span class="nick-tag">拼</span><span class="nick-tag">劲</span><span class="nick-tag">力</span><span class="nick-tag">壮</span><span class="nick-tag">强</span><span class="nick-tag">健</span><span class="nick-tag">旺</span><span class="nick-tag">盛</span><span class="nick-tag">兴</span><span class="nick-tag">荣</span><span class="nick-tag">华</span><span class="nick-tag">宝</span><span class="nick-tag">贝</span><span class="nick-tag">元</span><span class="nick-tag">卓</span><span class="nick-tag">越</span><span class="nick-tag">超</span><span class="nick-tag">飞</span><span class="nick-tag">翔</span><span class="nick-tag">鹏</span><span class="nick-tag">鹰</span><span class="nick-tag">虎</span><span class="nick-tag">龙</span><span class="nick-tag">骏</span><span class="nick-tag">驰</span><span class="nick-tag">腾</span><span class="nick-tag">跃</span><span class="nick-tag">冲</span><span class="nick-tag">达</span><span class="nick-tag">通</span><span class="nick-tag">成</span><span class="nick-tag">功</span><span class="nick-tag">胜</span><span class="nick-tag">凯</span><span class="nick-tag">捷</span><span class="nick-tag">庆</span><span class="nick-tag">欢</span><span class="nick-tag">悦</span><span class="nick-tag">畅</span><span class="nick-tag">舒</span><span class="nick-tag">泰</span><span class="nick-tag">然</span><span class="nick-tag">初</span><span class="nick-tag">真</span><span class="nick-tag">纯</span><span class="nick-tag">朴</span><span class="nick-tag">简</span><span class="nick-tag">素</span><span class="nick-tag">逸</span>
+      </div>
+
+      <h4 class="names-sub">小名双字 · 100</h4>
+      <div class="nick-grid">
+        <span class="nick-tag hot">安安</span><span class="nick-tag">康康</span><span class="nick-tag hot">乐乐</span><span class="nick-tag">欢欢</span><span class="nick-tag">顺顺</span><span class="nick-tag">宁宁</span><span class="nick-tag">暖暖</span><span class="nick-tag">满满</span><span class="nick-tag">圆圆</span><span class="nick-tag">团团</span><span class="nick-tag">豆豆</span><span class="nick-tag">果果</span><span class="nick-tag">禾禾</span><span class="nick-tag">苗苗</span><span class="nick-tag">壮壮</span><span class="nick-tag">旺旺</span><span class="nick-tag">荣荣</span><span class="nick-tag">华华</span><span class="nick-tag">元元</span><span class="nick-tag">飞飞</span><span class="nick-tag">翔翔</span><span class="nick-tag">鹏鹏</span><span class="nick-tag">虎虎</span><span class="nick-tag">龙龙</span><span class="nick-tag">骏骏</span><span class="nick-tag">驰驰</span><span class="nick-tag">腾腾</span><span class="nick-tag">跃跃</span><span class="nick-tag">冲冲</span><span class="nick-tag">达达</span><span class="nick-tag">通通</span><span class="nick-tag">成成</span><span class="nick-tag">胜胜</span><span class="nick-tag">凯凯</span><span class="nick-tag">捷捷</span><span class="nick-tag">庆庆</span><span class="nick-tag">悦悦</span><span class="nick-tag">畅畅</span><span class="nick-tag">舒舒</span><span class="nick-tag">泰泰</span><span class="nick-tag">然然</span><span class="nick-tag">真真</span><span class="nick-tag">纯纯</span><span class="nick-tag">素素</span><span class="nick-tag">逸逸</span><span class="nick-tag">星星</span><span class="nick-tag">天天</span><span class="nick-tag">多多</span><span class="nick-tag">好好</span><span class="nick-tag">棒棒</span><span class="nick-tag">强强</span><span class="nick-tag">健健</span><span class="nick-tag">兴兴</span><span class="nick-tag">盛盛</span><span class="nick-tag">宝宝</span><span class="nick-tag">贝贝</span><span class="nick-tag hot">小满</span><span class="nick-tag">小禾</span><span class="nick-tag">小苗</span><span class="nick-tag">小鱼</span><span class="nick-tag">小海</span><span class="nick-tag">小川</span><span class="nick-tag">小山</span><span class="nick-tag">小森</span><span class="nick-tag">小星</span><span class="nick-tag">小月</span><span class="nick-tag">小阳</span><span class="nick-tag">小光</span><span class="nick-tag">小清</span><span class="nick-tag">小静</span><span class="nick-tag">小诚</span><span class="nick-tag">小勇</span><span class="nick-tag">小闯</span><span class="nick-tag">小力</span><span class="nick-tag">小飞</span><span class="nick-tag">小翔</span><span class="nick-tag">小鹏</span><span class="nick-tag">小龙</span><span class="nick-tag">小骏</span><span class="nick-tag">小腾</span><span class="nick-tag">小跃</span><span class="nick-tag">小达</span><span class="nick-tag">小成</span><span class="nick-tag">小凯</span><span class="nick-tag">小捷</span><span class="nick-tag">小庆</span><span class="nick-tag">小悦</span><span class="nick-tag">小然</span><span class="nick-tag">小初</span><span class="nick-tag">小素</span><span class="nick-tag">小逸</span><span class="nick-tag">小谷</span><span class="nick-tag">小树</span><span class="nick-tag">小虎</span><span class="nick-tag">小鹰</span><span class="nick-tag hot">团子</span><span class="nick-tag">月亮</span><span class="nick-tag">太阳</span><span class="nick-tag hot">年年</span><span class="nick-tag hot">岁岁</span>
+      </div>
+    </div>
+
+    <div class="names-tip">
+      取名小提醒：趣味款重在讨彩头、好记好听；正式登记大名前，建议再核对一遍与姓氏连读是否拗口、有没有不好的谐音，以及家里字辈和户籍登记的字库要求。小名可以再叠一层：小满→满满，小禾→禾禾。出生后也可再请专业命名人士结合完整八字拟名。
+    </div>
+  </section>
+
+  <!-- 结论 -->
+  <section id="final">
+    <div class="sec-head">
+      <span class="bar"></span>
+      <h2>综合结论</h2>
+      <span class="idx">民俗参考排序</span>
+    </div>
+
+    <div class="final">
+      <h3>四天民俗排序与建议</h3>
+      <div class="final-list">
+        <div class="final-item first">
+          <div class="tag">第 1 选择</div>
+          <div class="d">12 月 24 日</div>
+          <div class="s">周四 · 成日 · 青龙 · 下午 申时 15:00—17:00（戊申时）</div>
+        </div>
+        <div class="final-item">
+          <div class="tag">第 2 选择</div>
+          <div class="d">12 月 21 日</div>
+          <div class="s">周一 · 执日 · 巳时 09:00—11:00（己巳时）</div>
+        </div>
+        <div class="final-item">
+          <div class="tag">不推荐</div>
+          <div class="d">12 月 23 日</div>
+          <div class="s">周三 · 危日 · 勾陈黑道</div>
+        </div>
+        <div class="final-item">
+          <div class="tag">不建议</div>
+          <div class="d">12 月 22 日</div>
+          <div class="s">周二 · 破日 · 冬至交接</div>
+        </div>
+      </div>
+      <p class="foot">
+        最终请以产科医生评估的孕周与母胎状况为第一优先：若医生建议的孕周未到或另有安排，宁可推迟，也不必为吉日提前手术。家人已计划 24 日下午手术，建议把申时 15:00—17:00 作为与医院沟通的首选台次；若只能排 13:00—15:00，也不必勉强改期。
+      </p>
+    </div>
+  </section>
+
+  <!-- 已定安排与五行 -->
+  <section id="plan">
+    <div class="sec-head">
+      <span class="bar"></span>
+      <h2>已定安排：12 月 24 日（周四）下午</h2>
+      <span class="idx">民俗参考 · 以医生排台为准</span>
+    </div>
+
+    <div class="plan-box">
+      <p>
+        <b>日期已定在下周四，即 12 月 24 日下午。</b>当天白天吉时只有两段：上午的午时（11:00—13:00）和下午的申时（15:00—17:00）；下午 13:00—15:00 是未时，不在吉时之列。
+        <b>如果医院能把手术排在下午，建议约在 15:00 之后，取申时 15:00—17:00（戊申时）</b>，这是当天下午唯一的吉时；若台次只能排 13:00—15:00，也不必为时辰硬改医疗安排。
+      </p>
+      <p>
+        下午申时对应的四柱八字：<span class="bazi">丙午 庚子 壬申 戊申</span>。年柱丙午、月柱庚子、日柱壬申、时柱戊申；壬水日主生于子月，月干庚金、日支申金、时支申金一路生水，时干戊土七杀坐申泄气，土不算强。
+      </p>
+    </div>
+
+    <div class="table-wrap" style="margin-top: 14px;">
+      <table>
+        <thead>
+          <tr>
+            <th>五行</th>
+            <th>来源（天干 / 地支 / 藏干）</th>
+            <th>数量</th>
+            <th>判断</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>木</strong></td>
+            <td>四柱与藏干中均无木</td>
+            <td class="rank-1"><strong>0</strong></td>
+            <td class="rank-1">缺木（全无）</td>
+          </tr>
+          <tr>
+            <td><strong>火</strong></td>
+            <td>丙、午、丁（午中藏）</td>
+            <td>3</td>
+            <td>有根，冬局调候全靠它</td>
+          </tr>
+          <tr>
+            <td><strong>土</strong></td>
+            <td>戊、己（午中藏）、戊（两申中藏）</td>
+            <td>4</td>
+            <td>数量不少，但多藏不透，偏弱</td>
+          </tr>
+          <tr>
+            <td><strong>金</strong></td>
+            <td>庚、申、申、庚（两申中藏）</td>
+            <td>5</td>
+            <td>偏旺，且生水</td>
+          </tr>
+          <tr>
+            <td><strong>水</strong></td>
+            <td>壬、子、癸（子中藏）、壬（两申中藏）</td>
+            <td>5</td>
+            <td>得令而旺</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="plan-box" style="margin-top: 14px;">
+      <h3>五行结论：缺木，金水偏旺，喜火木</h3>
+      <p>
+        一句话概括：<b>五行缺木，金、水两旺，火有根，土偏弱</b>。壬水生在子月（仲冬）本就得令，再得庚金与两个申金生扶，水势强；年柱丙午是全局的暖源，冬天出生最怕寒，火反而金贵。
+      </p>
+      <p>
+        传统命理不是「缺什么就硬补什么」，而是先看旺衰、再定喜用。此盘水旺金多，喜用多取<b>木</b>（食伤泄秀）与<b>火</b>（财星暖局），土可制水但不宜过旺；最忌再添金、水，让寒湿更重。
+      </p>
+      <p>
+        取名上的民俗建议：优先木属性或草木意象的字，如<b>楷、松岚、竹心、嘉树</b>，或小名里的<b>森、林、禾、苗、芽</b>；再搭一个温暖明亮的字，如<b>昭、昀、煜、旭</b>。下方另设「补五行 · 木属性名字 100 个」模块，可直接挑用。
+      </p>
+      <p class="plan-note">
+        两点提醒：一是若手术台次变化、实际出生不在申时，时柱会变（例如午时出生则为丙午时），五行结论要按实际出生时间重算；二是五行、喜用属于传统命理推演，没有科学依据，取名以好听、好写、寓意正为第一优先，不必为「补五行」牺牲名字的实用性。
+      </p>
+    </div>
+  </section>
+
+  <!-- 补五行名字 -->
+  <section id="wood">
+    <div class="sec-head">
+      <span class="bar"></span>
+      <h2>补五行 · 木属性名字 100 个</h2>
+      <span class="idx">对应缺木 · 民俗参考</span>
+    </div>
+
+    <div class="names-intro">
+      按下午申时四柱「丙午 庚子 壬申 戊申」，五行缺木。下列 100 个名字全部取木属性：木旁、草头、竹头、禾木旁，或草木意象的字，单字 50 个 + 双字 50 个。补五行属民俗做法，无科学依据，只作取名灵感。
+    </div>
+
+    <div class="names-block">
+      <h3 class="names-h">单字补木 · 50 个 <span>郑 + 单字</span></h3>
+      <div class="name-grid">
+        <div class="nchip"><b>郑梓</b><i>梓树成材，木中之王</i></div>
+        <div class="nchip"><b>郑桐</b><i>梧桐栖凤，高洁</i></div>
+        <div class="nchip"><b>郑楠</b><i>楠木珍贵，栋梁之材</i></div>
+        <div class="nchip"><b>郑森</b><i>三木成森，生机旺盛</i></div>
+        <div class="nchip"><b>郑林</b><i>双木成林，根系发达</i></div>
+        <div class="nchip"><b>郑栩</b><i>栩栩如生，灵动</i></div>
+        <div class="nchip"><b>郑榆</b><i>榆木坚韧，越老越稳</i></div>
+        <div class="nchip"><b>郑柯</b><i>斧柄之木，正直可靠</i></div>
+        <div class="nchip"><b>郑柏</b><i>松柏长青，耐寒</i></div>
+        <div class="nchip"><b>郑松</b><i>岁寒然后知松柏</i></div>
+        <div class="nchip"><b>郑杉</b><i>杉树挺拔，直上云霄</i></div>
+        <div class="nchip"><b>郑桦</b><i>白桦清秀，笔直</i></div>
+        <div class="nchip"><b>郑榕</b><i>榕树成荫，庇佑一方</i></div>
+        <div class="nchip"><b>郑枫</b><i>枫叶如火，热烈</i></div>
+        <div class="nchip"><b>郑栋</b><i>栋梁之才</i></div>
+        <div class="nchip"><b>郑梁</b><i>国之栋梁，有担当</i></div>
+        <div class="nchip"><b>郑桢</b><i>桢干之材，坚贞</i></div>
+        <div class="nchip"><b>郑朴</b><i>返璞归真，朴实</i></div>
+        <div class="nchip"><b>郑桓</b><i>桓桓武王，威武</i></div>
+        <div class="nchip"><b>郑彬</b><i>文质彬彬，温文</i></div>
+        <div class="nchip"><b>郑槿</b><i>木槿朝开，生生不息</i></div>
+        <div class="nchip"><b>郑植</b><i>培植希望，向上</i></div>
+        <div class="nchip"><b>郑树</b><i>十年树木，成材</i></div>
+        <div class="nchip"><b>郑楚</b><i>楚楚不凡，清朗</i></div>
+        <div class="nchip"><b>郑棠</b><i>海棠花开，雅致</i></div>
+        <div class="nchip"><b>郑梧</b><i>梧桐引凤，高洁</i></div>
+        <div class="nchip"><b>郑樾</b><i>树荫清凉，庇人</i></div>
+        <div class="nchip"><b>郑檀</b><i>檀木生香，沉静</i></div>
+        <div class="nchip"><b>郑棋</b><i>棋逢对手，聪明</i></div>
+        <div class="nchip"><b>郑禾</b><i>嘉禾瑞穗，丰足</i></div>
+        <div class="nchip"><b>郑季</b><i>四季平安，顺遂</i></div>
+        <div class="nchip"><b>郑科</b><i>科第登科，学业</i></div>
+        <div class="nchip"><b>郑秋</b><i>秋高气爽，丰收</i></div>
+        <div class="nchip"><b>郑穗</b><i>瑞穗丰年，圆满</i></div>
+        <div class="nchip"><b>郑稔</b><i>五谷丰稔，年年有余</i></div>
+        <div class="nchip"><b>郑稼</b><i>稼穑有成，踏实</i></div>
+        <div class="nchip"><b>郑稷</b><i>社稷之重，有担当</i></div>
+        <div class="nchip"><b>郑秉</b><i>秉性纯良，持正</i></div>
+        <div class="nchip"><b>郑竹</b><i>虚心有节，清直</i></div>
+        <div class="nchip"><b>郑箫</b><i>箫声悠扬，文雅</i></div>
+        <div class="nchip"><b>郑笙</b><i>笙歌喜乐，和顺</i></div>
+        <div class="nchip"><b>郑笛</b><i>笛声清亮，爽朗</i></div>
+        <div class="nchip"><b>郑筠</b><i>竹筠青翠，坚韧</i></div>
+        <div class="nchip"><b>郑若</b><i>上善若水，柔和</i></div>
+        <div class="nchip"><b>郑茗</b><i>茶香茗韵，清雅</i></div>
+        <div class="nchip"><b>郑茂</b><i>枝繁叶茂，兴旺</i></div>
+        <div class="nchip"><b>郑芃</b><i>草木芃芃，生机勃勃</i></div>
+        <div class="nchip"><b>郑苏</b><i>万物复苏，有生气</i></div>
+        <div class="nchip"><b>郑荀</b><i>荀草幽香，古雅</i></div>
+        <div class="nchip"><b>郑蔚</b><i>蔚然成林，气象大</i></div>
+      </div>
+    </div>
+
+    <div class="names-block">
+      <h3 class="names-h">双字补木 · 50 个 <span>郑 + 双字</span></h3>
+      <div class="name-grid">
+        <div class="nchip"><b>郑梓航</b><i>梓木为舟，扬帆远航</i></div>
+        <div class="nchip"><b>郑梓谦</b><i>梓材成器，谦谦君子</i></div>
+        <div class="nchip"><b>郑桐舟</b><i>梧桐小舟，诗意漂游</i></div>
+        <div class="nchip"><b>郑森屿</b><i>森屿海岛，自成一界</i></div>
+        <div class="nchip"><b>郑林熙</b><i>林间熙光，温暖明朗</i></div>
+        <div class="nchip"><b>郑栩然</b><i>栩栩然，自在生动</i></div>
+        <div class="nchip"><b>郑榆景</b><i>榆柳成景，岁月安稳</i></div>
+        <div class="nchip"><b>郑柯南</b><i>木旁有巧思，机灵正直</i></div>
+        <div class="nchip"><b>郑柏舟</b><i>诗经柏舟，坚定自守</i></div>
+        <div class="nchip"><b>郑松乔</b><i>松乔之寿，康健长久</i></div>
+        <div class="nchip"><b>郑杉野</b><i>杉林野趣，自然生长</i></div>
+        <div class="nchip"><b>郑桦川</b><i>白桦临川，清秀开阔</i></div>
+        <div class="nchip"><b>郑榕荫</b><i>榕树成荫，护佑家人</i></div>
+        <div class="nchip"><b>郑枫桥</b><i>枫桥夜泊，诗意满满</i></div>
+        <div class="nchip"><b>郑栋梁</b><i>国之栋梁，有担当</i></div>
+        <div class="nchip"><b>郑梁辰</b><i>谐音良辰，好时辰</i></div>
+        <div class="nchip"><b>郑桢泰</b><i>国桢民泰，安稳</i></div>
+        <div class="nchip"><b>郑朴真</b><i>返朴归真，本色</i></div>
+        <div class="nchip"><b>郑桓宇</b><i>气宇轩昂，威武</i></div>
+        <div class="nchip"><b>郑彬蔚</b><i>文质彬彬，蔚然成风</i></div>
+        <div class="nchip"><b>郑槿年</b><i>木槿流年，温柔有力</i></div>
+        <div class="nchip"><b>郑植梧</b><i>植梧引凤，栽下好树</i></div>
+        <div class="nchip"><b>郑树德</b><i>树德务滋，德行生长</i></div>
+        <div class="nchip"><b>郑楚风</b><i>楚风汉韵，清朗有骨</i></div>
+        <div class="nchip"><b>郑棠棣</b><i>棠棣之华，兄弟情深</i></div>
+        <div class="nchip"><b>郑梧桐</b><i>梧桐栖凤，高洁</i></div>
+        <div class="nchip"><b>郑庭樾</b><i>庭院树荫，家宅安宁</i></div>
+        <div class="nchip"><b>郑檀溪</b><i>跃马檀溪，有胆有识</i></div>
+        <div class="nchip"><b>郑棋远</b><i>棋高一着，志在远方</i></div>
+        <div class="nchip"><b>郑禾风</b><i>禾风送爽，五谷丰</i></div>
+        <div class="nchip"><b>郑季安</b><i>四季平安，岁岁安稳</i></div>
+        <div class="nchip"><b>郑秋实</b><i>春华秋实，付出有得</i></div>
+        <div class="nchip"><b>郑穗安</b><i>瑞穗平安，圆满</i></div>
+        <div class="nchip"><b>郑稔年</b><i>丰稔之年，仓廪实</i></div>
+        <div class="nchip"><b>郑稼轩</b><i>稼轩词韵，文武兼修</i></div>
+        <div class="nchip"><b>郑稷安</b><i>社稷安康，心系家国</i></div>
+        <div class="nchip"><b>郑秉文</b><i>秉文之德，温良</i></div>
+        <div class="nchip"><b>郑竹风</b><i>竹风清朗，两袖清风</i></div>
+        <div class="nchip"><b>郑箫然</b><i>箫声悠然，从容</i></div>
+        <div class="nchip"><b>郑笙歌</b><i>笙歌喜乐，热闹有福</i></div>
+        <div class="nchip"><b>郑笛远</b><i>笛声悠远，心怀天地</i></div>
+        <div class="nchip"><b>郑筠溪</b><i>竹筠清溪，清冽</i></div>
+        <div class="nchip"><b>郑若木</b><i>山海经神木，扶桑之光</i></div>
+        <div class="nchip"><b>郑茗川</b><i>茶山茗川，清润</i></div>
+        <div class="nchip"><b>郑茂林</b><i>茂林修竹，兰亭同款</i></div>
+        <div class="nchip"><b>郑芃野</b><i>芃芃其麦，诗经原野</i></div>
+        <div class="nchip"><b>郑苏醒</b><i>万物苏醒，蓬勃</i></div>
+        <div class="nchip"><b>郑桐华</b><i>桐花万里，前程锦绣</i></div>
+        <div class="nchip"><b>郑青木</b><i>青木向阳，四季常青</i></div>
+        <div class="nchip"><b>郑蔚然</b><i>蔚然成林，气象一新</i></div>
+      </div>
+    </div>
+
+    <div class="names-tip">
+      取用提醒：木旁字笔画普遍偏多，和「郑」连写时留意书写与电脑字库；若大名已经定下，也可以只用小名补木，如小禾、小森、小林。补木只是民俗做法，名字最终以好听、好写、寓意正为准。
+    </div>
+  </section>
+
+  <!-- 时辰参考 -->
+  <section id="hours">
+    <div class="sec-head">
+      <span class="bar"></span>
+      <h2>四天吉时参考</h2>
+      <span class="idx">传统时辰</span>
+    </div>
+
+    <div class="hours">
+      <div class="hour-card">
+        <h4>12 月 24 日（周四）</h4>
+        <div class="hour-tags">
+          <span>子 23—01</span><span>丑 01—03</span><span>卯 05—07</span>
+          <span>午 11—13</span><span>申 15—17</span><span>酉 17—19</span>
+        </div>
+        <p class="hour-note">上午取午时 11:00—13:00；下午取申时 15:00—17:00（未时为凶时）。</p>
+      </div>
+
+      <div class="hour-card">
+        <h4>12 月 21 日（周一）</h4>
+        <div class="hour-tags">
+          <span>寅 03—05</span><span>卯 05—07</span><span>巳 09—11</span>
+          <span>申 15—17</span><span>戌 19—21</span><span>亥 21—23</span>
+        </div>
+        <p class="hour-note">白天首选巳时（09:00—11:00）。</p>
+      </div>
+
+      <div class="hour-card">
+        <h4>12 月 23 日（周三）</h4>
+        <div class="hour-tags">
+          <span>寅 03—05</span><span>卯 05—07</span><span>巳 09—11</span>
+          <span>申 15—17</span>
+        </div>
+        <p class="hour-note">日辰本身偏弱，吉时仅作日常安排参考。</p>
+      </div>
+
+      <div class="hour-card">
+        <h4>12 月 22 日（周二）</h4>
+        <div class="hour-tags">
+          <span>寅 03—05</span><span>卯 05—07</span><span>巳 09—11</span>
+          <span>申 15—17</span><span>戌 19—21</span><span>亥 21—23</span>
+        </div>
+        <p class="hour-note">破日不建议安排手术，时辰仅供参考。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 免责声明 -->
+  <div class="disclaimer">
+    <h3>免责声明</h3>
+    <ol>
+      <li>黄历宜忌、建除十二神、吉神凶煞、冲煞与时辰等内容属于传统民俗文化，无科学依据，仅供文化参考与家人商量时使用。</li>
+      <li>本页「大模型观点」系依据各模型公开的通用分析框架整理归纳，并非对相应模型的实时调用，也不代表其官方输出。</li>
+      <li>剖宫产属于医疗行为，是否手术、何时手术须由具备资质的医疗机构及产科医生根据孕周与母胎情况决定；本页面不构成医疗建议，因参考本页内容作出的决定及其后果由使用者自行承担。</li>
+      <li>八字、时柱、命理格局等解读属于传统民俗推演，无科学依据，不构成对新生儿健康、性格或命运的预测。</li>
+      <li>黄历数据综合自公开黄历资料，不同流派、不同来源的宜忌与评级可能存在差异，本页排序为综合整理结果，不具权威性。</li>
+      <li>如对本页内容有异议或需更正，可联系站点维护者处理。</li>
+    </ol>
+  </div>
+
+  <footer>
+    民俗择日参考页 · 数据整理于 2026 年 12 月 · 内容仅供文化参考
+  </footer>
+
+</div>
+
+</body>
+</html>
